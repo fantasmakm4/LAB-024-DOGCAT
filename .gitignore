@@ -1,0 +1,14 @@
+# Evidencia local sensible: nunca publicar banderas ni artefactos crudos.
+05-Evidencias/privado/*
+!05-Evidencias/privado/.gitkeep
+
+# Material de autenticación o datos de otras prácticas.
+*.key
+*.pem
+id_rsa
+id_ed25519
+credentials*
+banderas*
+*flags*
+access.log
+backup.tar
